@@ -4,3 +4,11 @@
 - Ao fim do bloco, temos o controle de paginação
 
 <img width="1061" height="700" alt="image" src="https://github.com/user-attachments/assets/f390fe53-2163-4557-a706-a132ae39bde0" />
+
+## Adicionar curso
+<img width="426" height="203" alt="image" src="https://github.com/user-attachments/assets/52884106-8b21-47f4-a735-6e37401767e5" />
+
+
+#Editar curso
+<img width="422" height="207" alt="image" src="https://github.com/user-attachments/assets/59bc76fc-26d5-4061-950e-dacb31018c8b" />
+
