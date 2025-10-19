@@ -12,3 +12,5 @@
 ## Editar curso
 <img width="422" height="207" alt="image" src="https://github.com/user-attachments/assets/59bc76fc-26d5-4061-950e-dacb31018c8b" />
 
+## Excluir curso
+<img width="426" height="154" alt="image" src="https://github.com/user-attachments/assets/86285268-6c90-4a18-8205-58dd96977ff9" />
