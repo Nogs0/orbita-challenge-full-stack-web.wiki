@@ -14,6 +14,9 @@
 ## Editar aluno
 <img width="421" height="383" alt="image" src="https://github.com/user-attachments/assets/664b516c-3dd3-4382-a0f0-3ea79baa4d82" />
 
+## Excluir aluno
+<img width="424" height="153" alt="image" src="https://github.com/user-attachments/assets/5e43606f-64ee-4ee1-9313-5d6521f4124a" />
+
 
 ## Gerenciamento de matrículas:
 - Aqui você pode selecionar um curso no select e clicar em adicionar para que o item seja criado na tabela, as operações só são salvas ao clicar no botão salvar, tudo é gerenciado em memória antes disso.
